@@ -1,0 +1,23 @@
+# Virtual Environment
+venv/
+env/
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Database
+*.db
+project/db/jobs.db
+
+# Logs
+*.log
+job_scraper.log
+
+# Configuration (contains secrets)
+project/config.py
+
+# OS generated
+.DS_Store
+Thumbs.db
